@@ -9,7 +9,7 @@ import pytest
 from binaryornot.check import is_binary
 from ghapi.all import GhApi, paged
 
-from hooks.utils import find_files
+from hooks.utils import find_files  # TODO #73
 
 
 def _grep(filepath, regex):

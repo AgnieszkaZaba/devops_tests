@@ -21,8 +21,7 @@ jobs:
       - name: Check out devops_tests
         uses: actions/checkout@v4
         with:
-          repository: AgnieszkaZaba/devops_tests # TODO
-          ref: todos
+          repository: open-atmos/devops_tests
           path: devops_tests
 
       - name: Set up Python
@@ -39,7 +38,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          PYTHONPATH: ..
+          PYTHONPATH: devops_tests
         run: |
           python -m pytest -v \
             test_todos_annotated.py
