@@ -55,7 +55,7 @@ jobs:
         run: pytest -vv -rP -We . -k "not test_todos_annotated"
 
   check-todos:
-    uses: https://github.com/open-atmos/devops_tests/actions/check-todos.yml
+    uses: open-atmos/devops_tests/actions/check-todos.yml@main
     permissions:
       contents: read
       issues: read
